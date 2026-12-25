@@ -1,0 +1,27 @@
+# Render reads this file to create the live server
+services:
+  - type: web
+    name: panta-nashtam
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 24
+      - key: AI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: AI_DAILY_LIMIT
+        value: 150
+      # Not secret: it is shown on the login page of this demo
+      - key: DEMO_PASSWORD
+        value: raithu2026
+      # These are secret, so Render asks for them
+      - key: DATABASE_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
