@@ -19,6 +19,22 @@ It is on a free server that sleeps when nobody uses it, so the first page can ta
 
 The login page also shows these. Tap one to fill it in. To test everything with one login, use `mao`.
 
+## Screenshots
+
+The Village Agriculture Assistant works with farmers in the village, so these screens are shown in **Telugu**. The Mandal Agriculture Officer's screens are shown in **English**. Both users can switch language at any time.
+
+**Dashboard (Telugu):** late applications come first.
+
+![Dashboard in Telugu with the late application first](docs/1-dashboard-telugu.png)
+
+| Step 1: Paper check (Telugu) | Step 2: Field visit (Telugu) |
+|---|---|
+| ![AI points out the missing Aadhaar copy and the name difference](docs/2-paper-check-telugu.png) | ![AI writes the report and warns that the damage does not match the notes](docs/3-field-visit-telugu.png) |
+
+| Step 3: Decision (English) | History (English) |
+|---|---|
+| ![AI summary with approve, return and reject buttons](docs/4-decision-english.png) | ![History of every action with the letter to the farmer](docs/5-history-english.png) |
+
 ## 1. The problem
 
 When a cyclone or flood damages crops, farmers can get an input subsidy. Before that, field staff must list every affected farmer, check records, visit fields and prepare the case for a decision.
