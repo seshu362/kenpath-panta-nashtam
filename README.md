@@ -4,6 +4,12 @@ A mobile-friendly app that helps agriculture field officers in Andhra Pradesh pr
 
 > This is a sample project. All farmers, villages and officers in it are made up.
 
+## Live app
+
+**https://panta-nashtam.onrender.com**
+
+It is on a free server that sleeps when nobody uses it, so the first page can take about a minute to open.
+
 ## Demo login
 
 | Username | Password | Who |

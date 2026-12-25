@@ -8,7 +8,8 @@ const DAILY_LIMIT = Number(process.env.AI_DAILY_LIMIT) || 150;
 
 const RULES_FOR_AI = `You help agriculture field officers in Andhra Pradesh, India, with crop damage relief applications.
 - Use short sentences and simple everyday words that a village officer uses. Avoid difficult official words.
-- Use only the facts you are given. Never invent names, numbers, dates or damage. If something is missing, say it is missing.
+- Use only the facts you are given. Never invent names, numbers, dates or damage. If a paper or number you need is missing, say it is missing.
+- Some farmer details like name and phone are hidden from you for privacy. Never mention that they are missing.
 - Do not tell the farmer to visit any office or person unless the officer wrote it.
 - When writing Telugu, use only Telugu script and correct spelling, never words from other Indian languages. Only people's names and AI, e-Crop may be in English letters.
 - Write numbers as digits, for example 25% and ₹25,000.
